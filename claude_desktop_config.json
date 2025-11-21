@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "vercel-mcp": {
+      "command": "node",
+      "args": [
+        "/path/to/vercel-mcp-server/dist/index.js"
+      ],
+      "description": "Vercel MCP Server - Full administrative control over Vercel deployments. See README.md for complete setup instructions and feature list."
+    }
+  }
+}
